@@ -1,7 +1,7 @@
 package com.serilum.healingsoup;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.healingsoup.forge.config.IntegrateForgeConfig;
 import com.serilum.healingsoup.forge.events.ForgeSoupEvent;
 import com.serilum.healingsoup.util.Reference;

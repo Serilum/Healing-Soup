@@ -1,7 +1,7 @@
 package com.serilum.healingsoup;
 
-import com.natamus.collective.functions.CreativeModeTabFunctions;
-import com.natamus.collective.services.Services;
+import com.serilum.collective.functions.CreativeModeTabFunctions;
+import com.serilum.collective.services.Services;
 import com.serilum.healingsoup.config.ConfigHandler;
 import com.serilum.healingsoup.items.SoupFoods;
 import com.serilum.healingsoup.items.SoupItems;
